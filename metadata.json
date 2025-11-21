@@ -1,0 +1,5 @@
+{
+  "name": "Nexus IoT Simulator",
+  "description": "A fully simulated IoT Smart Home Dashboard with virtual sensors, devices, and AI-powered energy predictions using Gemini 2.5.",
+  "requestFramePermissions": []
+}
